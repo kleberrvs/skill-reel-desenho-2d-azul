@@ -1,6 +1,6 @@
 ---
 name: reel-desenho-2d-azul
-description: Cria reels verticais (1080x1920, cerca de 2 minutos) de desenho 2D chapado, com fundo azul, narração em off, etiquetas que pulam na palavra falada e um carimbo vermelho no termo-chave. Use quando a pessoa pedir um reel explicativo narrado sobre uma lei, uma matéria, um assunto de marketing ou qualquer tema, no estilo "desenho 2D narrado".
+description: Cria reels verticais (1080x1920, cerca de 2 minutos) de desenho 2D chapado, com fundo azul ou clean claro, narração em off, etiquetas que pulam na palavra falada e um carimbo vermelho no termo-chave. Use quando a pessoa pedir um reel explicativo narrado sobre uma lei, uma matéria, um assunto de marketing ou qualquer tema, no estilo "desenho 2D narrado".
 ---
 
 # Reel de desenho 2D narrado, com fundo azul
@@ -33,6 +33,24 @@ O estilo original é todo em roxo. Nesta versão **muda apenas o fundo e o cená
 | Legenda | texto `#FFFFFF`, contorno `#240A37` | não muda |
 
 O contorno de todos os desenhos é um traço grosso escuro (`#240A37`), igual em todos os objetos.
+
+## Variação: fundo clean claro
+
+Para um visual mais leve, de dia, troque só o fundo e o cenário por tons claros. A regra continua a mesma: personagem, livros, dinheiro, etiquetas e carimbo mantêm as cores originais.
+
+| Parte | Cor no fundo clean claro |
+| --- | --- |
+| Parede do fundo | `#F4F6FB` |
+| Chão | `#DDE4F0` (riscos `#CBD5E8`) |
+| Mesa e estante (corpo) | `#C9D5EC` |
+| Tampo da mesa, borda da estante | `#EDF1F9` |
+| Céu da janela | `#CFE3FA` (de dia, com sol `#FFD966` no lugar da lua) |
+| Prédios na janela | `#E9B98B` |
+| Tela de tabela-resumo | o cenário fica quase branco: camada `#FFFFFF` a 88% |
+| Legenda | texto escuro `#240A37` com contorno branco (texto branco some no fundo claro) |
+| Marca do perfil | `#8793B0` |
+
+O exemplo em `previa.html` tem um botão para alternar entre o fundo clean claro e o azul.
 
 ## O personagem
 

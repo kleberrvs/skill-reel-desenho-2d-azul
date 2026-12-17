@@ -11,7 +11,7 @@ Skill para o Claude Code que descreve um estilo de reel vertical: desenho 2D cha
 ## O que este pacote traz
 
 - `SKILL.md`: a receita completa do estilo (cores, personagem, cenários, roteiro, medidas, voz, conferência final).
-- `previa.html`: prévia animada do estilo. Abra no navegador (duplo clique).
+- `previa.html`: prévia animada do estilo, com botão para trocar o fundo (clean claro ou azul). Abra no navegador (duplo clique).
 - `exemplo-marketing-digital.json`: roteiro de exemplo, 9 cenas, sobre a evolução das IAs no marketing digital (como era há um ano e como é hoje).
 
 ## O que este pacote não traz

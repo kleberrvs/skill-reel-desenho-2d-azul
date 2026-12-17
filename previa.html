@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prévia reel 2D azul</title>
+<title>Prévia reel 2D narrado</title>
 <style>
   :root{
     --bg:#F3F6FB; --tx:#0B1B3A; --tx2:#4A5B7A; --card:#FFFFFF; --linha:#D9E1EF; --acento:#2F5FB8;
@@ -22,7 +22,7 @@
   .sub{color:var(--tx2)}
   .col-palco{position:sticky;top:12px}
   @media (max-width:760px){.col-palco{position:static}}
-  .palco{container-type:size;aspect-ratio:9/16;width:100%;max-width:360px;margin:0 auto;border-radius:18px;overflow:hidden;background:#17357A;position:relative;box-shadow:0 12px 40px rgba(6,18,43,.35)}
+  .palco{container-type:size;aspect-ratio:9/16;width:100%;max-width:360px;margin:0 auto;border-radius:18px;overflow:hidden;background:#F4F6FB;position:relative;box-shadow:0 12px 40px rgba(6,18,43,.35)}
   .palco svg{position:absolute;inset:0;width:100%;height:100%;display:block}
   .ov{position:absolute;inset:0;pointer-events:none}
   .k{position:absolute;left:50%;top:13%;background:var(--lilas);color:var(--tinta);font-weight:900;font-size:8cqw;line-height:1.05;padding:2.2cqw 4.4cqw;border-radius:2.2cqw;border:.9cqw solid var(--tinta);white-space:nowrap;text-align:center;box-shadow:0 1cqw 0 rgba(36,10,55,.45);transform:translateX(-50%) rotate(-1.2deg);animation:pop .45s cubic-bezier(.2,1.6,.4,1) both;animation-delay:var(--d,0s)}
@@ -30,7 +30,7 @@
   .big{font-size:9cqw;padding:2.6cqw 5cqw}
   .carimbo{position:absolute;left:50%;top:41%;color:var(--vermelho);background:var(--creme);border:1.2cqw solid var(--vermelho);padding:1.4cqw 4.4cqw;font-weight:900;font-size:9.5cqw;white-space:nowrap;letter-spacing:.02em;transform:translateX(-50%) rotate(-6deg);box-shadow:0 1cqw 0 rgba(36,10,55,.35);animation:bate .5s cubic-bezier(.2,1,.3,1) both;animation-delay:var(--d,0s)}
   .leg{position:absolute;left:0;right:0;top:73.5%;height:8cqw;text-align:center}
-  .leg span{position:absolute;left:0;right:0;font-weight:900;font-size:5.6cqw;color:#fff;-webkit-text-stroke:1.5cqw var(--tinta);paint-order:stroke fill;opacity:0;animation:capk var(--t,1.3s) linear var(--d,0s) both}
+  .leg span{position:absolute;left:0;right:0;font-weight:900;font-size:5.6cqw;color:var(--cap-f,#fff);-webkit-text-stroke:1.5cqw var(--cap-s,var(--tinta));paint-order:stroke fill;opacity:0;animation:capk var(--t,1.3s) linear var(--d,0s) both}
   .marca{position:absolute;left:0;right:0;bottom:4.2%;text-align:center;font-weight:800;font-size:3.1cqw;color:#8FA3CC;letter-spacing:.03em}
   .tab{position:absolute;left:5cqw;right:5cqw;top:25%}
   .lin{display:flex;align-items:center;gap:2.4cqw;margin-bottom:4.2cqw;animation:pop .4s cubic-bezier(.2,1.5,.4,1) both;animation-delay:var(--d,0s)}
@@ -71,33 +71,36 @@
   </div>
 
   <div>
-    <h1>Reel 2D narrado, fundo azul</h1>
-    <p class="sub">Exemplo animado de marketing digital: a evolução das IAs, como era há um ano e como é hoje. É uma ilustração do estilo, sem voz. Os textos são de exemplo e precisam de conferência antes de publicar.</p>
+    <h1>Reel 2D narrado, fundo clean</h1>
+    <p class="sub">Exemplo animado de marketing digital: a evolução das IAs, como era há um ano e como é hoje. É uma ilustração do estilo, sem voz. Use o botão abaixo do vídeo para trocar o fundo entre clean claro e azul. Os textos são de exemplo e precisam de conferência antes de publicar.</p>
 
-    <h2>O que mudou em relação ao original</h2>
+    <h2>Fundos disponíveis</h2>
     <div class="cartao">
       <table>
-        <tr><th>Parte</th><th>Original</th><th>Esta versão</th></tr>
-        <tr><td>Parede</td><td><span class="sw" style="background:#482275"></span>roxo</td><td><span class="sw" style="background:#17357A"></span>azul</td></tr>
-        <tr><td>Chão</td><td><span class="sw" style="background:#29114F"></span>roxo escuro</td><td><span class="sw" style="background:#0C1F4A"></span>azul escuro</td></tr>
-        <tr><td>Mesa e estante</td><td><span class="sw" style="background:#6640A3"></span>roxo</td><td><span class="sw" style="background:#2F5FB8"></span>azul</td></tr>
-        <tr><td>Céu da janela</td><td><span class="sw" style="background:#24124E"></span>roxo escuro</td><td><span class="sw" style="background:#0E2252"></span>azul escuro</td></tr>
-        <tr><td>Cabelo do personagem</td><td><span class="sw" style="background:#240A37"></span>curto, liso, escuro</td><td><span class="sw" style="background:#8A4B22"></span>cacheado, castanho-avermelhado</td></tr>
-        <tr><td>Todo o resto</td><td colspan="2">Igual ao original: camisa, livros, dinheiro, luz das janelas, etiquetas, legenda e carimbo.</td></tr>
+        <tr><th>Parte</th><th>Clean claro</th><th>Azul</th></tr>
+        <tr><td>Parede</td><td><span class="sw" style="background:#F4F6FB"></span>#F4F6FB</td><td><span class="sw" style="background:#17357A"></span>#17357A</td></tr>
+        <tr><td>Chão</td><td><span class="sw" style="background:#DDE4F0"></span>#DDE4F0</td><td><span class="sw" style="background:#0C1F4A"></span>#0C1F4A</td></tr>
+        <tr><td>Mesa e estante</td><td><span class="sw" style="background:#C9D5EC"></span>#C9D5EC</td><td><span class="sw" style="background:#2F5FB8"></span>#2F5FB8</td></tr>
+        <tr><td>Céu da janela</td><td><span class="sw" style="background:#CFE3FA"></span>#CFE3FA (dia)</td><td><span class="sw" style="background:#0E2252"></span>#0E2252 (noite)</td></tr>
+        <tr><td>Cabelo do personagem</td><td colspan="2"><span class="sw" style="background:#8A4B22"></span>cacheado, castanho-avermelhado (o original é curto, liso e escuro)</td></tr>
+        <tr><td>Todo o resto</td><td colspan="2">Igual ao original: camisa, livros, dinheiro, etiquetas, legenda e carimbo.</td></tr>
       </table>
     </div>
 
-    <h2>Cenas do exemplo</h2>
+    <h2>Copy do vídeo (narração)</h2>
     <div class="cartao">
       <ol>
-        <li><b>Um ano atrás:</b> IA era pedir um texto e torcer.</li>
-        <li><b>Copiar e colar:</b> uma resposta por vez, e você juntava tudo em várias ferramentas.</li>
-        <li><b>Hoje:</b> a IA pesquisa, escreve, cria imagem e vídeo e deixa pronto para aprovar.</li>
-        <li><b>Tabela-resumo (BIZU):</b> antes e hoje, lado a lado.</li>
-        <li><b>Sobrou a decisão:</b> o trabalho de montar saiu de você.</li>
-        <li><b>Fechamento:</b> chamada para comentar "IA".</li>
+        <li>Há um ano, usar inteligência artificial no marketing digital era pedir um texto e torcer.</li>
+        <li>Você escrevia um comando, a IA respondia uma vez, e você copiava e colava em outro lugar.</li>
+        <li>A imagem saía com texto torto, e o vídeo era curto, sem voz e sem controle.</li>
+        <li>Cada tarefa era uma ferramenta diferente, e quem juntava tudo era você.</li>
+        <li>Hoje a IA trabalha em etapas: pesquisa, escreve o roteiro, cria a imagem e o vídeo, e deixa pronto para você aprovar.</li>
+        <li>Ela lê os seus arquivos, lembra do seu produto e escreve no seu tom de voz.</li>
+        <li>Resumindo: antes era texto solto, um comando por vez e você juntando tudo. Hoje são várias etapas, entregues prontas e com o contexto do seu produto.</li>
+        <li>O trabalho de montar saiu de você e foi para a ferramenta. Sobrou a decisão.</li>
+        <li>Quem decide melhor ganha mais com a mesma IA. Comente IA e receba o passo a passo.</li>
       </ol>
-      <p class="sub" style="margin-top:8px;font-size:13px">O roteiro completo, com 9 cenas, está em <code>exemplo-marketing-digital.json</code>.</p>
+      <p class="sub" style="margin-top:8px;font-size:13px">Texto de exemplo, sem números. Confira os fatos antes de publicar. A prévia ao lado mostra 6 das 9 cenas.</p>
     </div>
 
     <h2>Atenção</h2>
@@ -109,23 +112,28 @@
 </main>
 
 <script>
+const TEMAS={
+  claro:{parede:'#F4F6FB',chao:'#DDE4F0',risco:'#CBD5E8',tampo:'#EDF1F9',corpo:'#C9D5EC',ceu:'#CFE3FA',predio:'#E9B98B',lua:'#FFD966',escuro:'#FFFFFF',opac:'.88',peitoril:'#FFFFFF',marca:'#8793B0',capf:'#240A37',caps:'#FFFFFF'},
+  azul:{parede:'#17357A',chao:'#0C1F4A',risco:'#10295E',tampo:'#4F7FD6',corpo:'#2F5FB8',ceu:'#0E2252',predio:'#F4D3A8',lua:'#FCF1DB',escuro:'#0A1740',opac:'.82',peitoril:'#E8EEFF',marca:'#8FA3CC',capf:'#FFFFFF',caps:'#240A37'}
+};
+let TM=TEMAS.claro, temaNome='claro';
 const T='#240A37';
 const st=(w)=>`stroke="${T}" stroke-width="${w||5}" stroke-linejoin="round" stroke-linecap="round"`;
 
 function janela(x,y,w,h){
   const sy=y+h*0.55;
-  return `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#0E2252" ${st(6)}/>
-  <rect x="${x+8}" y="${sy+30}" width="${w*0.3}" height="${h*0.45-38}" fill="#F4D3A8"/>
-  <rect x="${x+w*0.34}" y="${sy}" width="${w*0.28}" height="${h*0.45-8}" fill="#F4D3A8"/>
-  <rect x="${x+w*0.66}" y="${sy+50}" width="${w*0.3}" height="${h*0.45-58}" fill="#F4D3A8"/>
-  <circle cx="${x+w*0.68}" cy="${y+h*0.3}" r="22" fill="#FCF1DB" ${st(0)}/>
+  return `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${TM.ceu}" ${st(6)}/>
+  <rect x="${x+8}" y="${sy+30}" width="${w*0.3}" height="${h*0.45-38}" fill="${TM.predio}"/>
+  <rect x="${x+w*0.34}" y="${sy}" width="${w*0.28}" height="${h*0.45-8}" fill="${TM.predio}"/>
+  <rect x="${x+w*0.66}" y="${sy+50}" width="${w*0.3}" height="${h*0.45-58}" fill="${TM.predio}"/>
+  <circle cx="${x+w*0.68}" cy="${y+h*0.3}" r="22" fill="${TM.lua}" ${st(0)}/>
   <line x1="${x+w/2}" y1="${y}" x2="${x+w/2}" y2="${y+h}" ${st(5)}/>
   <line x1="${x}" y1="${y+h*0.5}" x2="${x+w}" y2="${y+h*0.5}" ${st(5)}/>
-  <rect x="${x-10}" y="${y+h}" width="${w+20}" height="16" rx="4" fill="#E8EEFF" ${st(5)}/>`;
+  <rect x="${x-10}" y="${y+h}" width="${w+20}" height="16" rx="4" fill="${TM.peitoril}" ${st(5)}/>`;
 }
 function estante(x,y,w,h){
   const cols=['#EF611F','#F682B1','#F1F1F6','#AEB0C8','#EF611F','#F682B1','#F1F1F6'];
-  let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#2F5FB8" ${st(6)}/>`;
+  let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${TM.corpo}" ${st(6)}/>`;
   const rows=4, rh=h/rows;
   for(let r=0;r<rows;r++){
     let bx=x+14,i=r*3+1;
@@ -134,21 +142,21 @@ function estante(x,y,w,h){
       s+=`<rect x="${bx}" y="${y+(r+1)*rh-14-bh}" width="${bw}" height="${bh}" fill="${cols[i%cols.length]}" ${st(3)}/>`;
       bx+=bw+4;i++;
     }
-    s+=`<rect x="${x}" y="${y+(r+1)*rh-14}" width="${w}" height="14" fill="#4F7FD6" ${st(4)}/>`;
+    s+=`<rect x="${x}" y="${y+(r+1)*rh-14}" width="${w}" height="14" fill="${TM.tampo}" ${st(4)}/>`;
   }
   return s;
 }
 function fundo(escuro){
-  let s=`<rect width="720" height="1280" fill="#17357A"/>
-  <rect y="1005" width="720" height="275" fill="#0C1F4A"/>`;
-  for(let i=0;i<7;i++) s+=`<line x1="${i*130-20}" y1="1020" x2="${i*130-70}" y2="1280" stroke="#10295E" stroke-width="4"/>`;
+  let s=`<rect width="720" height="1280" fill="${TM.parede}"/>
+  <rect y="1005" width="720" height="275" fill="${TM.chao}"/>`;
+  for(let i=0;i<7;i++) s+=`<line x1="${i*130-20}" y1="1020" x2="${i*130-70}" y2="1280" stroke="${TM.risco}" stroke-width="4"/>`;
   s+=janela(40,110,170,300)+janela(510,110,170,300)+estante(-30,560,170,440)+estante(580,560,170,440);
-  s+=`<rect x="-10" y="995" width="740" height="16" fill="#4F7FD6" ${st(5)}/>`;
-  s+=`<rect x="150" y="880" width="420" height="125" fill="#2F5FB8" ${st(6)}/><rect x="320" y="905" width="80" height="38" rx="6" fill="#4F7FD6" ${st(4)}/>`;
-  if(escuro) s+=`<rect width="720" height="1280" fill="#0A1740" opacity=".82"/>`;
+  s+=`<rect x="-10" y="995" width="740" height="16" fill="${TM.tampo}" ${st(5)}/>`;
+  s+=`<rect x="150" y="880" width="420" height="125" fill="${TM.corpo}" ${st(6)}/><rect x="320" y="905" width="80" height="38" rx="6" fill="${TM.tampo}" ${st(4)}/>`;
+  if(escuro) s+=`<rect width="720" height="1280" fill="${TM.escuro}" opacity="${TM.opac}"/>`;
   return s;
 }
-function mesaTampo(){ return `<rect x="125" y="852" width="470" height="32" rx="6" fill="#4F7FD6" ${st(6)}/>`; }
+function mesaTampo(){ return `<rect x="125" y="852" width="470" height="32" rx="6" fill="${TM.tampo}" ${st(6)}/>`; }
 function personagem(){
   let s='';
   // cabelo cacheado (atrás)
@@ -189,7 +197,7 @@ function painel(tipo){
   return s;
 }
 
-const marca='<div class="marca">@seuperfil</div>';
+const marca=()=>`<div class="marca" style="color:${TM.marca}">@seuperfil</div>`;
 function cap(parts,dur){
   const n=parts.length, t=dur/n;
   return `<div class="leg">`+parts.map((p,i)=>`<span style="--t:${t.toFixed(2)}s;--d:${(i*t).toFixed(2)}s">${p}</span>`).join('')+`</div>`;
@@ -206,7 +214,7 @@ const CENAS=[
   {nome:'Hoje', svg:()=>fundo()+personagem()+robo()+mesaTampo()+painel('novo'), html:()=>tags('HOJE',['pesquisa e roteiro','imagem e vídeo'])+cap(['hoje a IA','trabalha em etapas','e deixa pronto','para você aprovar'],D)},
   {nome:'Tabela BIZU', svg:()=>fundo(true), html:()=>{
     const P=[['texto solto','texto, imagem e vídeo'],['um comando','várias etapas'],['você junta tudo','a IA entrega pronto'],['não lembra de nada','lembra do seu produto']];
-    return `<div class="k" style="top:12%;--d:.1s">BIZU</div><div class="tab">`+P.map((p,i)=>`<div class="lin" style="--d:${(0.8+i*0.6).toFixed(1)}s"><div class="e">${p[0]}</div><i>→</i><div class="d">${p[1]}</div></div>`).join('')+`</div>`+cap(['antes: texto solto','hoje: várias etapas','entregues prontas'],D)+marca;}},
+    return `<div class="k" style="top:12%;--d:.1s">BIZU</div><div class="tab">`+P.map((p,i)=>`<div class="lin" style="--d:${(0.8+i*0.6).toFixed(1)}s"><div class="e">${p[0]}</div><i>→</i><div class="d">${p[1]}</div></div>`).join('')+`</div>`+cap(['antes: texto solto','hoje: várias etapas','entregues prontas'],D)+marca();}},
   {nome:'Sobrou a decisão', svg:()=>fundo()+personagem()+robo()+mesaTampo(), html:()=>tags('SOBROU A DECISÃO',['estratégia','aprovação'])+`<div class="carimbo" style="--d:2.4s">VOCÊ DECIDE</div>`+cap(['o trabalho de montar','saiu de você','sobrou a decisão'],D)},
   {nome:'Fechamento', svg:()=>fundo()+personagem()+robo()+mesaTampo(), html:()=>`<div class="b big" style="top:16%;--r:-1deg;--d:.1s">COMENTE IA</div><div class="b" style="top:25%;--r:1.4deg;--d:.7s">e receba o passo a passo</div>`+cap(['quem decide melhor','ganha mais','com a mesma IA'],D)}
 ];
@@ -214,19 +222,24 @@ const reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 let atual=0, timer=null, tocando=!reduz;
 const $svg=document.getElementById('svg'),$ov=document.getElementById('ov'),$ctrl=document.getElementById('ctrl'),$lc=document.getElementById('legenda-cena');
 function mostrar(i){
-  atual=i; const c=CENAS[i];
+  atual=i; const c=CENAS[i]; {const pl=document.getElementById('palco');pl.style.background=TM.parede;pl.style.setProperty('--cap-f',TM.capf);pl.style.setProperty('--cap-s',TM.caps);}
   $svg.innerHTML=`<svg viewBox="0 0 720 1280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${c.svg()}</svg>`;
-  $ov.innerHTML=c.html()+(c.nome==='Tabela BIZU'?'':marca);
+  $ov.innerHTML=c.html()+(c.nome==='Tabela BIZU'?'':marca());
   $lc.textContent=`Cena ${i+1} de ${CENAS.length}: ${c.nome}`;
   [...$ctrl.querySelectorAll('.pt')].forEach((b,j)=>b.classList.toggle('on',j===i));
   clearTimeout(timer);
   if(tocando) timer=setTimeout(()=>mostrar((i+1)%CENAS.length), D*1000);
 }
-$ctrl.innerHTML=`<button id="pp" type="button"></button>`+CENAS.map((c,i)=>`<button class="pt" type="button" aria-label="Cena ${i+1}: ${c.nome}"></button>`).join('');
+$ctrl.innerHTML=`<button id="pp" type="button"></button><button id="tm" type="button"></button>`+CENAS.map((c,i)=>`<button class="pt" type="button" aria-label="Cena ${i+1}: ${c.nome}"></button>`).join('');
 const pp=document.getElementById('pp');
 function rot(){pp.textContent=tocando?'Pausar':'Tocar';}
+const tmb=document.getElementById('tm');
+function rotT(){tmb.textContent=temaNome==='claro'?'Fundo: clean claro':'Fundo: azul';}
+tmb.onclick=()=>{temaNome=temaNome==='claro'?'azul':'claro';TM=TEMAS[temaNome];rotT();mostrar(atual);};
+rotT();
 pp.onclick=()=>{tocando=!tocando;rot();mostrar(atual);};
 $ctrl.querySelectorAll('.pt').forEach((b,i)=>b.onclick=()=>mostrar(i));
+(new URLSearchParams(location.search).get('t')==='azul')&&(temaNome='azul',TM=TEMAS.azul,rotT());
 rot(); mostrar(Math.min(CENAS.length-1,Math.max(0,parseInt(new URLSearchParams(location.search).get('c')||'0',10)||0)));
 </script>
 </body>
