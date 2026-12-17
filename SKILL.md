@@ -43,6 +43,40 @@ Regra: tudo é azul, menos o carimbo (vermelho) e a chamada final (laranja). Ass
 4. Escreva a fala de cada cena em frases curtas, uma ideia por frase.
 5. Mostre o roteiro cena a cena para a pessoa aprovar antes de gravar a voz.
 
+## Exemplo de roteiro (formato dos arquivos)
+
+`roteiro.json`, o que você aprova antes de gravar. Uma lista de cenas:
+
+```json
+{
+  "tema": "Crimes contra a administração pública",
+  "voz": "nome da voz escolhida",
+  "cenas": [
+    {
+      "id": 1,
+      "fala": "Quem cuida do dinheiro de todos e desvia para si mesmo comete peculato.",
+      "termo_chave": "peculato",
+      "etiquetas": ["servidor público", "dinheiro público"]
+    }
+  ],
+  "chamada_final": "Comente SIMULADO"
+}
+```
+
+`tempos.json`, gerado por `narrar.py`, com o início e o fim de cada palavra falada, em segundos:
+
+```json
+{ "cena": 1, "palavras": [ { "w": "Quem", "s": 0.00, "e": 0.28 }, { "w": "cuida", "s": 0.28, "e": 0.61 } ] }
+```
+
+A etiqueta entra em `s` da palavra que ela marca. O carimbo entra em `s` do `termo_chave`. A legenda troca de pedaço no `s` da primeira palavra do pedaço.
+
+## Como rodar o teste curto
+
+1. Gere só a cena 1 (voz, tempos, HTML) e veja a prévia no navegador.
+2. Confira: a etiqueta pula na palavra certa, o carimbo bate junto com a voz, a legenda não cobre nada.
+3. Só então gere as demais cenas e renderize o vídeo completo (por exemplo com `npx hyperframes render`).
+
 ## Os três scripts
 
 1. `narrar.py`: lê o roteiro e gera um arquivo de áudio por cena, com uma voz de narração (ElevenLabs ou outra). Guarda também o tempo de cada palavra falada, que é o que faz as etiquetas pularem na hora certa. Peça o tempo por palavra à própria API ou use uma transcrição com marcação de tempo.
@@ -60,9 +94,12 @@ Regra: tudo é azul, menos o carimbo (vermelho) e a chamada final (laranja). Ass
 
 ## Voz
 
-- Voz masculina grave e calma.
+- Use uma voz da biblioteca pronta do serviço de narração (por exemplo as vozes de narrador do ElevenLabs). Nunca use o clone da voz de uma pessoa real sem a autorização dela, e nunca a voz de quem é o dono do canal, para o vídeo não soar como outro conteúdo dele.
+- Perfil: masculina, grave, calma, de narrador de documentário. Antes de gravar tudo, teste a mesma frase de 10 segundos em 2 ou 3 vozes e escolha uma. Anote o nome da voz escolhida no roteiro, para todas as cenas saírem com a mesma.
 - Gravar sem exclamação e sem travessão no texto, para a leitura sair natural.
+- Mesma voz, mesma velocidade e mesma configuração em todas as cenas.
 - Acelerar o resultado final em 15% no `finalizar.py`.
+- A gravação gasta crédito da conta de quem usa: avise o valor e peça o OK antes de gravar.
 
 ## Fechamento
 
