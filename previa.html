@@ -157,25 +157,58 @@ function fundo(escuro){
   return s;
 }
 function mesaTampo(){ return `<rect x="125" y="852" width="470" height="32" rx="6" fill="${TM.tampo}" ${st(6)}/>`; }
-function personagem(){
+function braco(d,hx,hy){
+  return `<path d="${d}" fill="none" stroke="${T}" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="${d}" fill="none" stroke="#5B8FE8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="${hx}" cy="${hy}" r="19" fill="#E0A96D" ${st(5)}/>`;
+}
+const BRACOS={
+  mesa:   braco('M284 702 Q258 790 300 838',300,838)+braco('M436 702 Q462 790 420 838',420,838),
+  queixo: braco('M284 702 Q238 760 318 640',320,636)+braco('M436 702 Q462 790 420 838',420,838),
+  aponta: braco('M284 702 Q258 790 300 838',300,838)+braco('M436 702 Q500 690 462 598',462,594),
+  abertos:braco('M284 704 Q226 760 226 708',226,706)+braco('M436 704 Q494 760 494 708',494,706),
+  alto:   braco('M284 702 Q222 706 236 636',236,632)+braco('M436 702 Q498 706 484 636',484,632)
+};
+function rosto(exp){
+  const sobr={
+    duvida:'<path d="M318 530 L350 534" stroke-width="6"/><path d="M372 520 Q390 508 406 520" stroke-width="6"/>',
+    cansado:'<path d="M316 524 L350 536" stroke-width="6"/><path d="M404 524 L370 536" stroke-width="6"/>',
+    animado:'<path d="M318 522 Q334 506 350 520" stroke-width="6"/><path d="M370 520 Q386 506 402 522" stroke-width="6"/>',
+    confiante:'<path d="M318 532 L350 534" stroke-width="6"/><path d="M370 526 Q388 516 404 526" stroke-width="6"/>'
+  }[exp];
+  const boca={
+    duvida:`<path d="M338 600 Q348 592 358 600 Q368 608 380 598" fill="none" stroke="${T}" stroke-width="5" stroke-linecap="round"/>`,
+    cansado:`<path d="M340 604 Q360 598 382 606" fill="none" stroke="${T}" stroke-width="5" stroke-linecap="round"/>`,
+    animado:`<path d="M334 592 Q360 630 386 592 Z" fill="#7A1F2B" ${st(5)}/><path d="M346 610 Q360 620 374 610 Q360 606 346 610Z" fill="#F682B1"/>`,
+    confiante:`<path d="M340 600 Q366 614 390 590" fill="none" stroke="${T}" stroke-width="5" stroke-linecap="round"/>`
+  }[exp];
+  const olhos = exp==='cansado'
+    ? `<path d="M326 566 Q336 574 346 566" fill="none" stroke="${T}" stroke-width="5" stroke-linecap="round"/><path d="M374 566 Q384 574 394 566" fill="none" stroke="${T}" stroke-width="5" stroke-linecap="round"/>`
+    : `<circle cx="338" cy="564" r="6" fill="${T}"/><circle cx="382" cy="564" r="6" fill="${T}"/>`;
+  return `<ellipse cx="360" cy="562" rx="58" ry="66" fill="#E0A96D" ${st(5)}/>
+  <ellipse cx="302" cy="570" rx="11" ry="15" fill="#E0A96D" ${st(4)}/><ellipse cx="418" cy="570" rx="11" ry="15" fill="#E0A96D" ${st(4)}/>
+  <circle cx="337" cy="564" r="20" fill="rgba(255,255,255,.55)" ${st(4)}/><circle cx="383" cy="564" r="20" fill="rgba(255,255,255,.55)" ${st(4)}/>
+  <path d="M357 562 L363 562" ${st(4)}/><path d="M317 562 L304 560 M403 562 L416 560" ${st(3)}/>
+  ${olhos}
+  <g fill="none" stroke="${T}" stroke-linecap="round">${sobr}</g>
+  ${boca}`;
+}
+function personagem(exp='duvida',arm='mesa'){
   let s='';
   // cabelo cacheado (atrás)
   for(const a of [-178,-155,-132,-110,-88,-66,-44,-22,-2]){
-    const r=a*Math.PI/180; s+=`<circle cx="${360+Math.cos(r)*60}" cy="${545+Math.sin(r)*58}" r="26" fill="#8A4B22" ${st(4)}/>`;
+    const r=a*Math.PI/180; s+=`<circle cx="${360+Math.cos(r)*58}" cy="${548+Math.sin(r)*60}" r="26" fill="#8A4B22" ${st(4)}/>`;
   }
   // corpo
   s+=`<rect x="268" y="650" width="184" height="215" rx="62" fill="#5B8FE8" ${st(5)}/>`;
   s+=`<rect x="338" y="618" width="44" height="50" fill="#E0A96D" ${st(5)}/>`;
   s+=`<path d="M330 660 L352 740 M390 660 L368 740" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>`;
   s+=`<rect x="335" y="735" width="50" height="62" rx="6" fill="#fff" ${st(4)}/><rect x="345" y="745" width="30" height="16" rx="3" fill="#B384F6"/><rect x="345" y="768" width="30" height="5" fill="#C9C7D9"/>`;
-  // cabeça
-  s+=`<circle cx="360" cy="560" r="62" fill="#E0A96D" ${st(5)}/>`;
-  s+=`<circle cx="298" cy="568" r="13" fill="#E0A96D" ${st(4)}/><circle cx="422" cy="568" r="13" fill="#E0A96D" ${st(4)}/>`;
-  // franja cacheada
-  for(const [x,y,r] of [[322,508,20],[348,498,22],[376,498,22],[402,508,20]]) s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#8A4B22" ${st(4)}/>`;
-  s+=`<circle cx="338" cy="566" r="6" fill="${T}"/><circle cx="382" cy="566" r="6" fill="${T}"/>`;
-  s+=`<path d="M326 548 L350 552 M394 552 L418 548" stroke="${T}" stroke-width="5" stroke-linecap="round"/>`;
-  s+=`<path d="M338 592 Q360 608 384 592" fill="none" stroke="${T}" stroke-width="5" stroke-linecap="round"/>`;
+  // braços (na frente do corpo)
+  s+=BRACOS[arm];
+  // rosto e franja
+  s+=rosto(exp);
+  for(const [x,y,r] of [[324,508,20],[350,498,22],[378,498,22],[402,508,20]]) s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#8A4B22" ${st(4)}/>`;
   return s;
 }
 function robo(){
@@ -209,14 +242,14 @@ function tags(k,bs,topK=13){
 }
 const D=5.6;
 const CENAS=[
-  {nome:'Um ano atrás', svg:()=>fundo()+personagem()+mesaTampo()+painel('velho'), html:()=>tags('UM ANO ATRÁS',['marketing digital','só texto'])+cap(['há um ano,','usar IA era','pedir um texto','e torcer'],D)},
-  {nome:'Copiar e colar', svg:()=>fundo()+personagem()+mesaTampo()+painel('velho'), html:()=>tags('VOCÊ JUNTAVA',['várias ferramentas','tudo manual'])+`<div class="carimbo" style="--d:2.2s">COPIAR E COLAR</div>`+cap(['você copiava','e colava','em outro lugar'],D)},
-  {nome:'Hoje', svg:()=>fundo()+personagem()+robo()+mesaTampo()+painel('novo'), html:()=>tags('HOJE',['pesquisa e roteiro','imagem e vídeo'])+cap(['hoje a IA','trabalha em etapas','e deixa pronto','para você aprovar'],D)},
+  {nome:'Um ano atrás', svg:()=>fundo()+personagem('duvida','queixo')+mesaTampo()+painel('velho'), html:()=>tags('UM ANO ATRÁS',['marketing digital','só texto'])+cap(['há um ano,','usar IA era','pedir um texto','e torcer'],D)},
+  {nome:'Copiar e colar', svg:()=>fundo()+personagem('cansado','mesa')+mesaTampo()+painel('velho'), html:()=>tags('VOCÊ JUNTAVA',['várias ferramentas','tudo manual'])+`<div class="carimbo" style="--d:2.2s">COPIAR E COLAR</div>`+cap(['você copiava','e colava','em outro lugar'],D)},
+  {nome:'Hoje', svg:()=>fundo()+personagem('animado','aponta')+robo()+mesaTampo()+painel('novo'), html:()=>tags('HOJE',['pesquisa e roteiro','imagem e vídeo'])+cap(['hoje a IA','trabalha em etapas','e deixa pronto','para você aprovar'],D)},
   {nome:'Tabela BIZU', svg:()=>fundo(true), html:()=>{
     const P=[['texto solto','texto, imagem e vídeo'],['um comando','várias etapas'],['você junta tudo','a IA entrega pronto'],['não lembra de nada','lembra do seu produto']];
     return `<div class="k" style="top:12%;--d:.1s">BIZU</div><div class="tab">`+P.map((p,i)=>`<div class="lin" style="--d:${(0.8+i*0.6).toFixed(1)}s"><div class="e">${p[0]}</div><i>→</i><div class="d">${p[1]}</div></div>`).join('')+`</div>`+cap(['antes: texto solto','hoje: várias etapas','entregues prontas'],D)+marca();}},
-  {nome:'Sobrou a decisão', svg:()=>fundo()+personagem()+robo()+mesaTampo(), html:()=>tags('SOBROU A DECISÃO',['estratégia','aprovação'])+`<div class="carimbo" style="--d:2.4s">VOCÊ DECIDE</div>`+cap(['o trabalho de montar','saiu de você','sobrou a decisão'],D)},
-  {nome:'Fechamento', svg:()=>fundo()+personagem()+robo()+mesaTampo(), html:()=>`<div class="b big" style="top:16%;--r:-1deg;--d:.1s">COMENTE IA</div><div class="b" style="top:25%;--r:1.4deg;--d:.7s">e receba o passo a passo</div>`+cap(['quem decide melhor','ganha mais','com a mesma IA'],D)}
+  {nome:'Sobrou a decisão', svg:()=>fundo()+personagem('confiante','abertos')+robo()+mesaTampo(), html:()=>tags('SOBROU A DECISÃO',['estratégia','aprovação'])+`<div class="carimbo" style="--d:2.4s">VOCÊ DECIDE</div>`+cap(['o trabalho de montar','saiu de você','sobrou a decisão'],D)},
+  {nome:'Fechamento', svg:()=>fundo()+personagem('animado','alto')+robo()+mesaTampo(), html:()=>`<div class="b big" style="top:16%;--r:-1deg;--d:.1s">COMENTE IA</div><div class="b" style="top:25%;--r:1.4deg;--d:.7s">e receba o passo a passo</div>`+cap(['quem decide melhor','ganha mais','com a mesma IA'],D)}
 ];
 const reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 let atual=0, timer=null, tocando=!reduz;

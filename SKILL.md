@@ -54,11 +54,14 @@ O exemplo em `previa.html` tem um botão para alternar entre o fundo clean claro
 
 ## O personagem
 
-- Homem de camisa azul, com crachá pendurado no pescoço por um cordão branco, pele morena clara, olhos pequenos e pretos, sobrancelhas expressivas.
-- **Cabelo diferente do original.** O original tem cabelo curto, liso e escuro. Esta versão usa **cabelo cacheado e volumoso, castanho-avermelhado (`#8A4B22`)**, para o vídeo não ficar idêntico ao outro. Se quiser outro visual, troque só o cabelo (cor e formato) e mantenha o resto.
-- Fica de frente, da cintura para cima, atrás da mesa, no centro do quadro.
+- Homem de camisa azul, com crachá pendurado no pescoço por um cordão branco, pele morena clara, da cintura para cima, atrás da mesa, no centro do quadro.
+- **Rosto novo, diferente do original.** O original tem rosto redondo, olhos pequenos e sem óculos. Esta versão tem **rosto oval, óculos redondos de lentes claras, sobrancelhas grossas e orelhas pequenas**.
+- **Expressões que mudam por cena:** dúvida (uma sobrancelha levantada, boca ondulada), cansado (olhos meio fechados, sobrancelhas caídas, boca reta), animado (sobrancelhas levantadas, sorriso aberto com língua), confiante (sorriso de canto).
+- **Cabelo diferente do original.** O original tem cabelo curto, liso e escuro. Esta versão usa **cabelo cacheado e volumoso, castanho-avermelhado (`#8A4B22`)**.
+- **Bracinhos.** Braços grossos, da cor da camisa, com contorno escuro e mãos redondas cor de pele, desenhados na frente do corpo. Poses: apoiados na mesa, mão no queixo (dúvida), apontando para a tela, mãos abertas (de "sobrou a decisão") e braços para o alto (comemorando).
 - Respira (sobe e desce 4 px) e pisca a cada 3 a 5 segundos. A boca não precisa acompanhar a fala, porque a voz é em off.
-- Personagens de apoio (cliente, padeiro, policial, motorista) usam o mesmo traço e a mesma regra de cor: roupas em cores lisas, contorno escuro.
+- Personagens de apoio (cliente, padeiro, policial, motorista, um robozinho assistente lilás) usam o mesmo traço e a mesma regra de cor: roupas em cores lisas, contorno escuro.
+- Se quiser outro visual, troque cabelo, óculos ou cor da camisa, mas mantenha o contorno e a proporção.
 
 ## Cenários
 
@@ -149,7 +152,7 @@ A etiqueta entra em `s` da palavra que ela marca. O carimbo entra em `s` do term
 - A palavra do carimbo é a mesma que a voz fala na hora.
 - Nenhuma etiqueta fica sobre a legenda.
 - Só o fundo e o cenário estão azuis. Personagem, livros, dinheiro, etiquetas e carimbo estão com as cores originais.
-- O cabelo do personagem é diferente do original.
+- O rosto e o cabelo do personagem são diferentes do original, e os bracinhos aparecem.
 - O texto e a legenda estão com a acentuação certa em português.
 - Os fatos do tema foram conferidos em fonte confiável. O exemplo de marketing digital é ilustrativo e precisa de conferência antes de publicar.
 - O vídeo tem entre 1min40 e 2min.
