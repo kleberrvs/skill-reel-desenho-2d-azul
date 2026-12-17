@@ -80,7 +80,7 @@
         <tr><th>Parte</th><th>Clean claro</th><th>Azul</th></tr>
         <tr><td>Parede</td><td><span class="sw" style="background:#F4F6FB"></span>#F4F6FB</td><td><span class="sw" style="background:#17357A"></span>#17357A</td></tr>
         <tr><td>Chão</td><td><span class="sw" style="background:#DDE4F0"></span>#DDE4F0</td><td><span class="sw" style="background:#0C1F4A"></span>#0C1F4A</td></tr>
-        <tr><td>Mesa e estante</td><td><span class="sw" style="background:#C9D5EC"></span>#C9D5EC</td><td><span class="sw" style="background:#2F5FB8"></span>#2F5FB8</td></tr>
+        <tr><td>Mesa e armário</td><td><span class="sw" style="background:#C9D5EC"></span>#C9D5EC</td><td><span class="sw" style="background:#2F5FB8"></span>#2F5FB8</td></tr>
         <tr><td>Céu da janela</td><td><span class="sw" style="background:#CFE3FA"></span>#CFE3FA (dia)</td><td><span class="sw" style="background:#0E2252"></span>#0E2252 (noite)</td></tr>
         <tr><td>Cabelo do personagem</td><td colspan="2"><span class="sw" style="background:#8A4B22"></span>cacheado, castanho-avermelhado (o original é curto, liso e escuro)</td></tr>
         <tr><td>Todo o resto</td><td colspan="2">Igual ao original: camisa, livros, dinheiro, etiquetas, legenda e carimbo.</td></tr>
@@ -113,7 +113,7 @@
 
 <script>
 const TEMAS={
-  claro:{parede:'#F4F6FB',chao:'#DDE4F0',risco:'#CBD5E8',tampo:'#EDF1F9',corpo:'#C9D5EC',ceu:'#CFE3FA',predio:'#E9B98B',lua:'#FFD966',escuro:'#FFFFFF',opac:'.88',peitoril:'#FFFFFF',marca:'#8793B0',capf:'#240A37',caps:'#FFFFFF'},
+  claro:{parede:'#F4F6FB',chao:'#DDE4F0',risco:'#CBD5E8',tampo:'#EDF1F9',corpo:'#C9D5EC',ceu:'#CFE3FA',predio:'#E9B98B',lua:'#FFD966',escuro:'#FFFFFF',opac:'.76',peitoril:'#FFFFFF',marca:'#8793B0',capf:'#240A37',caps:'#FFFFFF'},
   azul:{parede:'#17357A',chao:'#0C1F4A',risco:'#10295E',tampo:'#4F7FD6',corpo:'#2F5FB8',ceu:'#0E2252',predio:'#F4D3A8',lua:'#FCF1DB',escuro:'#0A1740',opac:'.82',peitoril:'#E8EEFF',marca:'#8FA3CC',capf:'#FFFFFF',caps:'#240A37'}
 };
 let TM=TEMAS.claro, temaNome='claro';
@@ -146,13 +146,55 @@ function estante(x,y,w,h){
   }
   return s;
 }
+const VERDE='#5FBF7A';
+function folhas(cx,by,n,alt,larg){
+  let s='';
+  for(let k=0;k<n;k++){
+    const a=(-80+160*k/(n-1))*Math.PI/180, L=alt*(0.75+0.25*Math.cos(a*1.3));
+    const ex=cx+Math.sin(a)*L*0.8, ey=by-Math.cos(a)*L;
+    s+=`<ellipse cx="${(cx+ex)/2}" cy="${(by+ey)/2}" rx="${larg}" ry="${L/2}" transform="rotate(${a*180/Math.PI} ${(cx+ex)/2} ${(by+ey)/2})" fill="${VERDE}" ${st(4)}/>`;
+  }
+  return s;
+}
+function quadroBranco(){
+  return `<rect x="470" y="130" width="214" height="172" rx="8" fill="#FFFFFF" ${st(6)}/>
+  <rect x="496" y="302" width="162" height="12" rx="5" fill="${TM.tampo}" ${st(4)}/>
+  <rect x="502" y="246" width="28" height="42" fill="#B384F6" ${st(4)}/><rect x="544" y="222" width="28" height="66" fill="#EF611F" ${st(4)}/>
+  <rect x="586" y="196" width="28" height="92" fill="#B384F6" ${st(4)}/><rect x="628" y="170" width="28" height="118" fill="#EF611F" ${st(4)}/>
+  <path d="M498 236 L548 206 L592 182 L646 148" fill="none" stroke="#3FAE62" stroke-width="7" stroke-linecap="round"/>
+  <path d="M630 146 L650 146 L650 166" fill="none" stroke="#3FAE62" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`;
+}
+function relogio(){
+  return `<circle cx="352" cy="200" r="46" fill="#FFFFFF" ${st(6)}/>
+  <path d="M352 166 L352 172 M352 228 L352 234 M318 200 L324 200 M380 200 L386 200" ${st(4)}/>
+  <path d="M352 200 L352 176 M352 200 L372 210" ${st(5)}/>`;
+}
+function arquivo(x,y,w){
+  const h=1000-y; let s=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${TM.corpo}" ${st(6)}/>`;
+  const g=h/3;
+  for(let k=1;k<3;k++) s+=`<line x1="${x}" y1="${y+g*k}" x2="${x+w}" y2="${y+g*k}" ${st(5)}/>`;
+  for(let k=0;k<3;k++) s+=`<rect x="${x+w/2-22}" y="${y+g*k+g/2-6}" width="44" height="12" rx="6" fill="${TM.tampo}" ${st(4)}/>`;
+  return s;
+}
+function vaso(cx,y,w,h){ return `<path d="M${cx-w/2} ${y} L${cx+w/2} ${y} L${cx+w/2-8} ${y+h} L${cx-w/2+8} ${y+h} Z" fill="#EF611F" ${st(5)}/>`; }
+function luminaria(cx){
+  return `<line x1="${cx}" y1="-10" x2="${cx}" y2="62" ${st(4)}/><path d="M${cx-46} 104 Q${cx-46} 62 ${cx} 62 Q${cx+46} 62 ${cx+46} 104 Z" fill="${TM.tampo}" ${st(5)}/><rect x="${cx-26}" y="104" width="52" height="8" rx="4" fill="#FFE9A8" ${st(3)}/>`;
+}
+function monitorCostas(){
+  return `<rect x="150" y="742" width="104" height="76" rx="8" fill="#B7B0D1" ${st(6)}/><circle cx="202" cy="780" r="7" fill="#E8E6F4" ${st(3)}/><rect x="190" y="818" width="24" height="36" fill="#AEB0C8" ${st(5)}/>`;
+}
 function fundo(escuro){
   let s=`<rect width="720" height="1280" fill="${TM.parede}"/>
   <rect y="1005" width="720" height="275" fill="${TM.chao}"/>`;
   for(let i=0;i<7;i++) s+=`<line x1="${i*130-20}" y1="1020" x2="${i*130-70}" y2="1280" stroke="${TM.risco}" stroke-width="4"/>`;
-  s+=janela(40,110,170,300)+janela(510,110,170,300)+estante(-30,560,170,440)+estante(580,560,170,440);
+  s+=luminaria(250)+luminaria(470);
+  s+=janela(40,150,170,280)+relogio()+quadroBranco();
+  // arquivo com vaso na esquerda e planta alta na direita
+  s+=folhas(100,712,5,110,18)+vaso(100,700,60,40)+arquivo(30,740,140);
+  s+=folhas(648,905,7,230,22)+vaso(648,900,84,100);
   s+=`<rect x="-10" y="995" width="740" height="16" fill="${TM.tampo}" ${st(5)}/>`;
   s+=`<rect x="150" y="880" width="420" height="125" fill="${TM.corpo}" ${st(6)}/><rect x="320" y="905" width="80" height="38" rx="6" fill="${TM.tampo}" ${st(4)}/>`;
+  s+=monitorCostas();
   if(escuro) s+=`<rect width="720" height="1280" fill="${TM.escuro}" opacity="${TM.opac}"/>`;
   return s;
 }

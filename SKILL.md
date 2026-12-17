@@ -11,14 +11,14 @@ Esta skill é a receita do estilo. Ela não traz código pronto: quem usa escrev
 
 ## Regra de cor: só o fundo é azul
 
-O estilo original é todo em roxo. Nesta versão **muda apenas o fundo e o cenário** (parede, chão, mesa, estantes, céu da janela). **Todo o resto fica com as cores originais**: personagem, livros, dinheiro, luz das janelas, etiquetas, legenda e carimbo.
+O estilo original é todo em roxo. Nesta versão **muda apenas o fundo e o cenário** (parede, chão, mesa, armário, céu da janela). **Todo o resto fica com as cores originais**: personagem, livros, dinheiro, luz das janelas, etiquetas, legenda e carimbo.
 
 | Parte | Cor nesta versão | Observação |
 | --- | --- | --- |
 | Parede do fundo | `#17357A` | era roxo `#482275` |
 | Chão | `#0C1F4A` | era `#29114F` |
-| Mesa e estante (corpo) | `#2F5FB8` | era `#6640A3` |
-| Tampo da mesa, borda da estante | `#4F7FD6` | era `#8A5FCA` |
+| Mesa e armário (corpo) | `#2F5FB8` | era `#6640A3` |
+| Tampo da mesa, puxadores e luminárias | `#4F7FD6` | era `#8A5FCA` |
 | Céu dentro da janela | `#0E2252` | era `#24124E` |
 | Tela escura de tabela | `#0A1740` | fundo da tabela-resumo |
 | Luz dos prédios na janela | `#F4D3A8` | não muda |
@@ -42,8 +42,8 @@ Para um visual mais leve, de dia, troque só o fundo e o cenário por tons claro
 | --- | --- |
 | Parede do fundo | `#F4F6FB` |
 | Chão | `#DDE4F0` (riscos `#CBD5E8`) |
-| Mesa e estante (corpo) | `#C9D5EC` |
-| Tampo da mesa, borda da estante | `#EDF1F9` |
+| Mesa e armário (corpo) | `#C9D5EC` |
+| Tampo da mesa, puxadores e luminárias | `#EDF1F9` |
 | Céu da janela | `#CFE3FA` (de dia, com sol `#FFD966` no lugar da lua) |
 | Prédios na janela | `#E9B98B` |
 | Tela de tabela-resumo | o cenário fica quase branco: camada `#FFFFFF` a 88% |
@@ -65,9 +65,10 @@ O exemplo em `previa.html` tem um botão para alternar entre o fundo clean claro
 
 ## Cenários
 
-- **Escritório à noite:** duas janelas altas com lua e prédios acesos, estantes cheias de livros coloridos nas laterais, mesa roxa no lugar de azul, chão escuro com riscos de madeira.
-- **Cenas de apoio:** padaria, rua com prédios e carro laranja, e qualquer lugar que ilustre o exemplo. Mesmo traço, mesmo céu noturno azul.
-- **Tabela-resumo:** o escritório escurece (cenário a 25% de brilho) e entra uma tabela de pares, "termo → significado", com a palavra "BIZU" no topo. A coluna da esquerda é branca e a da direita é lilás.
+- **Escritório (cenário principal):** parede lisa, duas luminárias penduradas no teto, janela com prédios, relógio de parede e um quadro branco com gráfico de barras subindo e seta verde. Do lado esquerdo, um arquivo de três gavetas com um vasinho em cima. Do lado direito, uma planta alta num vaso laranja. No centro, a mesa de trabalho com o personagem atrás, um monitor visto de costas à esquerda e, em algumas cenas, um robozinho assistente à direita. Chão liso com riscos suaves.
+- **Cenas de apoio:** quando o assunto pede, mude de lugar (reunião, rua, loja). Mesmo traço, mesma regra de cor, mesmo céu.
+- **Tabela-resumo:** o escritório fica apagado (camada de cor por cima) e entra uma tabela de pares, "termo → significado", com a palavra "BIZU" no topo. A coluna da esquerda é branca e a da direita é lilás.
+- **Cores do cenário que não mudam entre os fundos:** o verde das plantas (`#5FBF7A`), o laranja dos vasos (`#EF611F`), o branco do quadro e do relógio e as cores das barras do gráfico (`#B384F6` e `#EF611F`).
 
 ## O que aparece na tela
 
