@@ -1,75 +1,100 @@
 ---
 name: reel-desenho-2d-azul
-description: Cria reels verticais (1080x1920, cerca de 2 minutos) de desenho 2D chapado em azul, com narração em off, etiquetas que pulam na palavra falada e um carimbo vermelho no termo-chave. Use quando a pessoa pedir um reel explicativo narrado sobre uma lei, artigo ou matéria, no estilo "desenho 2D narrado".
+description: Cria reels verticais (1080x1920, cerca de 2 minutos) de desenho 2D chapado, com fundo azul, narração em off, etiquetas que pulam na palavra falada e um carimbo vermelho no termo-chave. Use quando a pessoa pedir um reel explicativo narrado sobre uma lei, uma matéria, um assunto de marketing ou qualquer tema, no estilo "desenho 2D narrado".
 ---
 
-# Reel de desenho 2D narrado, em azul
+# Reel de desenho 2D narrado, com fundo azul
 
-Estilo de vídeo curto e explicativo. Um personagem desenhado num cenário chapado, uma voz narrando em off, e a tela marcando com etiquetas e carimbo as palavras que importam. Esta skill é a receita do estilo. Ela não traz código pronto: quem usa escreve os três scripts descritos abaixo, seguindo as medidas daqui.
+Estilo de vídeo curto e explicativo. Um personagem desenhado num cenário chapado, uma voz narrando em off, e a tela marcando com etiquetas e carimbo as palavras que importam. A cada 4 a 8 segundos o cenário ou o enquadramento muda, e de vez em quando entra uma tabela-resumo.
 
-## O que o vídeo tem
+Esta skill é a receita do estilo. Ela não traz código pronto: quem usa escreve os três scripts descritos abaixo, seguindo as medidas daqui. Há uma prévia animada do estilo no arquivo `previa.html`.
 
-- Formato vertical 1080x1920, 30 quadros por segundo, cerca de 1min50.
-- Desenho chapado (cores lisas, sem degradê pesado, sem textura), tudo feito em código HTML e SVG, sem imagem gerada por IA.
-- Um personagem fixo (um homem de camisa e gravata, por exemplo) num escritório à noite, com janela, mesa, luminária e quadro na parede.
-- Narração em off, uma voz masculina grave e calma, gravada por cena.
-- Etiquetas que pulam no alto da tela no momento em que a palavra é falada.
-- Um carimbo vermelho que marca o termo principal da cena (por exemplo o verbo do crime).
-- Legenda branca com contorno escuro, em pedaços curtos.
-- Trilha de suspense bem baixa e um efeito sonoro só no termo-chave.
-- Fechamento com uma chamada para comentar uma palavra-chave.
+## Regra de cor: só o fundo é azul
 
-## Paleta azul
+O estilo original é todo em roxo. Nesta versão **muda apenas o fundo e o cenário** (parede, chão, mesa, estantes, céu da janela). **Todo o resto fica com as cores originais**: personagem, livros, dinheiro, luz das janelas, etiquetas, legenda e carimbo.
 
-| Uso | Cor |
-| --- | --- |
-| Fundo da noite | `#0B1B3A` |
-| Parede e cenário escuro | `#122A57` |
-| Cenário médio (mesa, estante) | `#1E4FA3` |
-| Personagem e objetos | `#3B82F6` |
-| Luz da janela e luminária | `#BFDBFE` |
-| Contorno da legenda | `#06122B` |
-| Texto da legenda e das etiquetas | `#FFFFFF` |
-| Carimbo do termo-chave | `#D62828` |
-| Botão e chamada final | `#F97316` |
+| Parte | Cor nesta versão | Observação |
+| --- | --- | --- |
+| Parede do fundo | `#17357A` | era roxo `#482275` |
+| Chão | `#0C1F4A` | era `#29114F` |
+| Mesa e estante (corpo) | `#2F5FB8` | era `#6640A3` |
+| Tampo da mesa, borda da estante | `#4F7FD6` | era `#8A5FCA` |
+| Céu dentro da janela | `#0E2252` | era `#24124E` |
+| Tela escura de tabela | `#0A1740` | fundo da tabela-resumo |
+| Luz dos prédios na janela | `#F4D3A8` | não muda |
+| Lua | `#FCF1DB` | não muda |
+| Camisa do personagem | `#5B8FE8` | não muda |
+| Pele | `#E0A96D` | não muda |
+| Livros | `#EF611F`, `#F682B1`, `#F1F1F6`, `#AEB0C8` | não mudam |
+| Dinheiro | `#76D881` | não muda |
+| Etiqueta do termo-chave | `#B384F6` com texto `#240A37` | não muda |
+| Etiquetas brancas | `#FFFFFB` com texto `#240A37` | não mudam |
+| Carimbo | placa `#FFFFFB`, borda e texto `#D62828` | não muda |
+| Legenda | texto `#FFFFFF`, contorno `#240A37` | não muda |
 
-Regra: tudo é azul, menos o carimbo (vermelho) e a chamada final (laranja). Assim o olho vai direto ao que importa. Se a pessoa quiser outra cor base, troque só as quatro primeiras linhas da tabela e mantenha o vermelho e o laranja.
+O contorno de todos os desenhos é um traço grosso escuro (`#240A37`), igual em todos os objetos.
+
+## O personagem
+
+- Homem de camisa azul, com crachá pendurado no pescoço por um cordão branco, pele morena clara, olhos pequenos e pretos, sobrancelhas expressivas.
+- **Cabelo diferente do original.** O original tem cabelo curto, liso e escuro. Esta versão usa **cabelo cacheado e volumoso, castanho-avermelhado (`#8A4B22`)**, para o vídeo não ficar idêntico ao outro. Se quiser outro visual, troque só o cabelo (cor e formato) e mantenha o resto.
+- Fica de frente, da cintura para cima, atrás da mesa, no centro do quadro.
+- Respira (sobe e desce 4 px) e pisca a cada 3 a 5 segundos. A boca não precisa acompanhar a fala, porque a voz é em off.
+- Personagens de apoio (cliente, padeiro, policial, motorista) usam o mesmo traço e a mesma regra de cor: roupas em cores lisas, contorno escuro.
+
+## Cenários
+
+- **Escritório à noite:** duas janelas altas com lua e prédios acesos, estantes cheias de livros coloridos nas laterais, mesa roxa no lugar de azul, chão escuro com riscos de madeira.
+- **Cenas de apoio:** padaria, rua com prédios e carro laranja, e qualquer lugar que ilustre o exemplo. Mesmo traço, mesmo céu noturno azul.
+- **Tabela-resumo:** o escritório escurece (cenário a 25% de brilho) e entra uma tabela de pares, "termo → significado", com a palavra "BIZU" no topo. A coluna da esquerda é branca e a da direita é lilás.
+
+## O que aparece na tela
+
+- **Etiqueta do termo-chave:** retângulo lilás de cantos arredondados, texto escuro em negrito e caixa alta, bem grande, no alto da tela.
+- **Etiquetas brancas:** logo abaixo da lilás, levemente inclinadas (1 a 2 graus), texto escuro em negrito, uma frase curta em cada.
+- **Balão de fala:** branco, com contorno escuro e rabinho apontando para quem fala. Serve para citações.
+- **Carimbo vermelho:** placa clara, borda e texto vermelhos, girada cerca de 6 graus, com o verbo ou a palavra que resume a cena.
+- **Legenda:** branca, em negrito, com contorno escuro, em pedaços de 2 a 4 palavras, na altura de 74% da tela, sobre a mesa.
+- **Marca do perfil:** o @ do perfil, pequeno, na base da tela, em cinza-azulado.
+- **Fechamento:** uma etiqueta branca com a chamada ("TREINE ISSO", "COMENTE ...") e a legenda embaixo.
 
 ## Roteiro
 
-1. Escolha o tema: uma lei, um artigo ou uma matéria. Exemplo: crimes contra a administração pública.
-2. Divida em 8 a 12 cenas, uma ideia por cena, de 8 a 14 segundos cada.
-3. Em cada cena, escolha um termo-chave (o que vai receber o carimbo) e de duas a quatro palavras para virar etiqueta.
-4. Escreva a fala de cada cena em frases curtas, uma ideia por frase.
-5. Mostre o roteiro cena a cena para a pessoa aprovar antes de gravar a voz.
+1. Escolha o tema: uma lei, um artigo, uma matéria ou um assunto de marketing.
+2. Divida em 8 a 12 cenas, uma ideia por cena, de 5 a 10 segundos cada.
+3. Em cada cena, escolha um termo-chave (o que vai na etiqueta lilás ou no carimbo) e de uma a três etiquetas brancas.
+4. Escreva a fala em frases curtas, uma ideia por frase, sem exclamação e sem travessão.
+5. Se o tema tem pares (termo e significado), faça uma cena de tabela-resumo antes do fechamento.
+6. Mostre o roteiro cena a cena para a pessoa aprovar antes de gravar a voz.
 
 ## Exemplo de roteiro (formato dos arquivos)
 
-`roteiro.json`, o que você aprova antes de gravar. Uma lista de cenas:
+`roteiro.json`, o que você aprova antes de gravar. Uma lista de cenas. O exemplo completo, sobre marketing digital (como era a IA há um ano e como é hoje), está em `exemplo-marketing-digital.json`.
 
 ```json
 {
-  "tema": "Crimes contra a administração pública",
+  "tema": "A evolução das IAs no marketing digital",
   "voz": "nome da voz escolhida",
   "cenas": [
     {
       "id": 1,
-      "fala": "Quem cuida do dinheiro de todos e desvia para si mesmo comete peculato.",
-      "termo_chave": "peculato",
-      "etiquetas": ["servidor público", "dinheiro público"]
+      "cenario": "escritorio",
+      "fala": "Há um ano, usar IA no marketing era pedir um texto e torcer.",
+      "termo_chave": "um ano atrás",
+      "etiquetas": ["marketing digital", "só texto"]
     }
   ],
-  "chamada_final": "Comente SIMULADO"
+  "chamada_final": "Comente IA"
 }
 ```
 
 `tempos.json`, gerado por `narrar.py`, com o início e o fim de cada palavra falada, em segundos:
 
 ```json
-{ "cena": 1, "palavras": [ { "w": "Quem", "s": 0.00, "e": 0.28 }, { "w": "cuida", "s": 0.28, "e": 0.61 } ] }
+{ "cena": 1, "palavras": [ { "w": "Há", "s": 0.00, "e": 0.18 }, { "w": "um", "s": 0.18, "e": 0.30 } ] }
 ```
 
-A etiqueta entra em `s` da palavra que ela marca. O carimbo entra em `s` do `termo_chave`. A legenda troca de pedaço no `s` da primeira palavra do pedaço.
+A etiqueta entra em `s` da palavra que ela marca. O carimbo entra em `s` do termo-chave. A legenda troca de pedaço no `s` da primeira palavra do pedaço.
 
 ## Como rodar o teste curto
 
@@ -85,12 +110,12 @@ A etiqueta entra em `s` da palavra que ela marca. O carimbo entra em `s` do `ter
 
 ## Medidas do estilo
 
-- **Etiqueta:** cápsula arredondada, texto branco em negrito, fundo azul `#1E4FA3`. Fica no alto da tela (entre y 200 e 420). Entra pulando: sobe 40 px com leve exagero (overshoot) em cerca de 0,3 s. Sai sozinha depois de 1,5 s.
-- **Carimbo:** retângulo girado cerca de 6 graus, borda grossa e texto em caixa alta, em vermelho `#D62828`. Entra "batendo": começa 1,6 vezes maior e encolhe até 1,0 em 0,15 s, com um tremor curto. Fica na tela até o fim da cena.
-- **Legenda:** branca, contorno escuro de 6 px, centralizada em y 1400, atrás das etiquetas, em pedaços de 2 a 4 palavras que trocam no tempo da fala.
-- **Câmera:** nunca parada. Deriva lenta de 2% de zoom por cena, e um corte seco entre uma cena e a outra.
-- **Personagem:** respira (sobe e desce 4 px), pisca a cada 3 a 5 segundos. A boca não precisa acompanhar a fala, porque a voz é em off.
-- **Som:** trilha de suspense a menos 32 dB, efeito sonoro curto só no momento do carimbo, nada mais.
+- Formato vertical 1080x1920, 30 quadros por segundo.
+- **Etiqueta:** entra pulando, sobe 40 px com leve exagero (overshoot) em cerca de 0,3 s. Sai sozinha depois de 1,5 s, ou fica até o fim da cena se for o termo-chave.
+- **Carimbo:** entra 1,6 vez maior e "bate" até o tamanho normal em 0,15 s, com um tremor curto. Fica na tela até o fim da cena.
+- **Legenda:** contorno de 6 px, 2 a 4 palavras por vez.
+- **Câmera:** nunca parada. Deriva de 2% de zoom por cena e corte seco entre uma cena e a outra.
+- **Som:** trilha de suspense a menos 32 dB e um efeito curto só no momento do carimbo. Nada mais.
 
 ## Voz
 
@@ -101,16 +126,14 @@ A etiqueta entra em `s` da palavra que ela marca. O carimbo entra em `s` do `ter
 - Acelerar o resultado final em 15% no `finalizar.py`.
 - A gravação gasta crédito da conta de quem usa: avise o valor e peça o OK antes de gravar.
 
-## Fechamento
-
-A última cena não tem carimbo. Mostra uma chamada de uma palavra para comentar (por exemplo "Comente SIMULADO"), em laranja `#F97316`, e termina.
-
 ## Antes de entregar, confira
 
 - A palavra do carimbo é a mesma que a voz fala na hora.
 - Nenhuma etiqueta fica sobre a legenda.
-- O vermelho do carimbo continua saltando sobre o azul.
+- Só o fundo e o cenário estão azuis. Personagem, livros, dinheiro, etiquetas e carimbo estão com as cores originais.
+- O cabelo do personagem é diferente do original.
 - O texto e a legenda estão com a acentuação certa em português.
+- Os fatos do tema foram conferidos em fonte confiável. O exemplo de marketing digital é ilustrativo e precisa de conferência antes de publicar.
 - O vídeo tem entre 1min40 e 2min.
 
 ## Limites desta skill

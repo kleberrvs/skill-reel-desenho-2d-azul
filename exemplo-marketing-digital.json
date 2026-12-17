@@ -1,0 +1,79 @@
+{
+  "tema": "A evolução das IAs no marketing digital: como era há um ano e como é hoje",
+  "aviso": "Texto ilustrativo, sem números. Confira os fatos e as ferramentas citadas em fonte atual antes de publicar.",
+  "voz": "nome da voz escolhida (voz pronta da biblioteca)",
+  "duracao_estimada": "cerca de 1min20",
+  "cenas": [
+    {
+      "id": 1,
+      "cenario": "escritorio",
+      "fala": "Há um ano, usar inteligência artificial no marketing digital era pedir um texto e torcer.",
+      "termo_chave": "UM ANO ATRÁS",
+      "etiquetas": ["marketing digital", "só texto"]
+    },
+    {
+      "id": 2,
+      "cenario": "escritorio",
+      "fala": "Você escrevia um comando, a IA respondia uma vez, e você copiava e colava em outro lugar.",
+      "termo_chave": "COPIAR E COLAR",
+      "carimbo": "COPIAR E COLAR",
+      "etiquetas": ["um comando", "uma resposta"]
+    },
+    {
+      "id": 3,
+      "cenario": "escritorio",
+      "fala": "A imagem saía com texto torto, e o vídeo era curto, sem voz e sem controle.",
+      "termo_chave": "TEXTO TORTO",
+      "etiquetas": ["imagem", "vídeo curto"]
+    },
+    {
+      "id": 4,
+      "cenario": "escritorio",
+      "fala": "Cada tarefa era uma ferramenta diferente, e quem juntava tudo era você.",
+      "termo_chave": "VOCÊ JUNTAVA",
+      "etiquetas": ["várias ferramentas", "tudo manual"]
+    },
+    {
+      "id": 5,
+      "cenario": "escritorio_com_assistente",
+      "fala": "Hoje a IA trabalha em etapas: pesquisa, escreve o roteiro, cria a imagem e o vídeo, e deixa pronto para você aprovar.",
+      "termo_chave": "HOJE",
+      "etiquetas": ["pesquisa", "roteiro", "imagem e vídeo"]
+    },
+    {
+      "id": 6,
+      "cenario": "escritorio_com_assistente",
+      "fala": "Ela lê os seus arquivos, lembra do seu produto e escreve no seu tom de voz.",
+      "termo_chave": "CONTEXTO",
+      "etiquetas": ["seus arquivos", "seu produto", "seu tom"]
+    },
+    {
+      "id": 7,
+      "cenario": "tabela",
+      "titulo_tabela": "BIZU",
+      "pares": [
+        ["texto solto", "texto, imagem e vídeo"],
+        ["um comando", "várias etapas"],
+        ["você junta tudo", "a IA entrega pronto"],
+        ["não lembra de nada", "lembra do seu produto"]
+      ],
+      "fala": "Resumindo: antes era texto solto, um comando por vez e você juntando tudo. Hoje são várias etapas, entregues prontas e com o contexto do seu produto."
+    },
+    {
+      "id": 8,
+      "cenario": "escritorio_com_assistente",
+      "fala": "O trabalho de montar saiu de você e foi para a ferramenta. Sobrou a decisão.",
+      "termo_chave": "SOBROU A DECISÃO",
+      "carimbo": "VOCÊ DECIDE",
+      "etiquetas": ["estratégia", "aprovação"]
+    },
+    {
+      "id": 9,
+      "cenario": "fechamento",
+      "fala": "Quem decide melhor ganha mais com a mesma IA. Comente IA e receba o passo a passo.",
+      "termo_chave": "COMENTE IA",
+      "etiquetas": ["e receba o passo a passo"]
+    }
+  ],
+  "chamada_final": "Comente IA"
+}
