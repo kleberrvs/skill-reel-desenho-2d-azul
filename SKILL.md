@@ -72,6 +72,8 @@ O exemplo em `previa.html` tem um botão para alternar entre o fundo clean claro
 
 ## O que aparece na tela
 
+**Fonte: Montserrat** em tudo (etiquetas, balões, carimbo, tabela, legenda e marca do perfil). Etiquetas e carimbo em ExtraBold (800) ou Black (900), legenda em ExtraBold, marca do perfil em Bold (700). Fonte gratuita do Google Fonts. Como a Montserrat é larga, mantenha as frases das etiquetas curtas.
+
 - **Etiqueta do termo-chave:** retângulo lilás de cantos arredondados, texto escuro em negrito e caixa alta, bem grande, no alto da tela.
 - **Etiquetas brancas:** logo abaixo da lilás, levemente inclinadas (1 a 2 graus), texto escuro em negrito, uma frase curta em cada.
 - **Balão de fala:** branco, com contorno escuro e rabinho apontando para quem fala. Serve para citações.
